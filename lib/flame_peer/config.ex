@@ -3,8 +3,6 @@ defmodule FlamePeer.Config do
 
   alias __MODULE__
 
-  require Logger
-
   @valid_opts [
     :log,
     :env,
